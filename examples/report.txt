@@ -1,0 +1,75 @@
+snapshot written to examples/snapshot-laptop.json
+
+shutwave: concurrent preshutdown plan for LAPTOP-GC2CLLFI
+====================================================================
+
+Registry service keys ............ 876
+Win32 services enumerated ........ 320
+Accepting SERVICE_CONTROL_PRESHUTDOWN 17
+
+Preshutdown surface (SCM notifies these one at a time)
+--------------------------------------------------------------------
+  service                             timeout  source   stage
+  DeviceInstall                      60.0 min  declared 0
+  UsoSvc                             60.0 min  declared 0
+  gpsvc                              15.0 min  declared 0
+  ASUSSystemAnalysis                  3.0 min  default  0
+  DiagTrack                           3.0 min  default  0
+  DoSvc                               3.0 min  default  0
+  DsSvc                               3.0 min  default  0
+  esifsvc                             3.0 min  default  0
+  hns                                 3.0 min  default  0
+  NgcCtnrSvc                          3.0 min  default  0
+  PimIndexMaintenanceSvc_1b7a61d      3.0 min  default  0
+  SecurityHealthService               3.0 min  default  0
+  SensorService                       3.0 min  default  0
+  UnistoreSvc_1b7a61d                 3.0 min  default  0
+  UserDataSvc_1b7a61d                 3.0 min  default  0
+  WpnUserService_1b7a61d              3.0 min  default  0
+  wuauserv                            3.0 min  default  0
+
+Dependency structure
+--------------------------------------------------------------------
+  Precedence edges between preshutdown services: 0
+    None. Every preshutdown service is independent of the others,
+    so the serial notification order is not required by any
+    declared dependency.
+  Minimum synchronisation stages: 1
+
+Worst-case completion of the preshutdown phase
+--------------------------------------------------------------------
+  SCM, strictly serial ............ 177.0 min (10620000 ms)
+  Dependency-optimal concurrency .. 60.0 min (3600000 ms)
+  Reduction ....................... 2.95x
+  Critical path ................... DeviceInstall
+
+Blast radius of one hung handler
+--------------------------------------------------------------------
+  Services delayed, SCM serial .... 16
+  Services delayed, optimal ....... 0
+
+Plan verification
+--------------------------------------------------------------------
+  PASS 0 precedence constraints satisfied, critical path weight
+       equals the reported optimum, optimum <= serial cost.
+
+Not load-bearing for ordering
+--------------------------------------------------------------------
+  These declare more than the 3.0 min SCM default and have no
+  preshutdown service waiting on them, so the only effect of the
+  extra time is worst-case shutdown delay:
+    DeviceInstall                    60.0 min  (Device Install Service)
+    UsoSvc                           60.0 min  (Update Orchestrator Service)
+    gpsvc                            15.0 min  (Group Policy Client)
+  Combined serial exposure from these: 135.0 min
+
+Measured shutdowns on this machine (event 200, n=34)
+--------------------------------------------------------------------
+  Total shutdown .............. median 27.7 s, mean 1.0 min, max 7.2 min
+  Preshutdown notifications ... median 1.6 s, mean 34.3 s, max 5.7 min
+  Share of total shutdown ..... median 8%, mean 20%
+  The median is small and the maximum is 212x larger: the cost of
+  this phase lives entirely in the tail, which is what a serial
+  notification order produces.
+
+chart written to docs\before_after.png

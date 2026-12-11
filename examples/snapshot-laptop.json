@@ -1,0 +1,454 @@
+{
+  "machine": "LAPTOP-GC2CLLFI",
+  "services": [
+    {
+      "name": "DeviceInstall",
+      "display_name": "Device Install Service",
+      "timeout_ms": 3600000,
+      "declared_timeout_ms": 3600000,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "UsoSvc",
+      "display_name": "Update Orchestrator Service",
+      "timeout_ms": 3600000,
+      "declared_timeout_ms": 3600000,
+      "state": 4,
+      "direct_deps": [
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    },
+    {
+      "name": "gpsvc",
+      "display_name": "Group Policy Client",
+      "timeout_ms": 900000,
+      "declared_timeout_ms": 900000,
+      "state": 4,
+      "direct_deps": [
+        "mup",
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "mup",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    },
+    {
+      "name": "ASUSSystemAnalysis",
+      "display_name": "ASUS System Analysis",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "DiagTrack",
+      "display_name": "Connected User Experiences and Telemetry",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    },
+    {
+      "name": "DoSvc",
+      "display_name": "Delivery Optimization",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    },
+    {
+      "name": "DsSvc",
+      "display_name": "Data Sharing Service",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "esifsvc",
+      "display_name": "Intel(R) Dynamic Tuning service",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "hns",
+      "display_name": "Host Network Service",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [
+        "nsi",
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "nsi",
+        "nsiproxy",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    },
+    {
+      "name": "NgcCtnrSvc",
+      "display_name": "Microsoft Passport Container",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    },
+    {
+      "name": "PimIndexMaintenanceSvc_1b7a61d",
+      "display_name": "Contact Data_1b7a61d",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "SecurityHealthService",
+      "display_name": "Windows Security Service",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    },
+    {
+      "name": "SensorService",
+      "display_name": "Sensor Service",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "UnistoreSvc_1b7a61d",
+      "display_name": "User Data Storage_1b7a61d",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "UserDataSvc_1b7a61d",
+      "display_name": "User Data Access_1b7a61d",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "WpnUserService_1b7a61d",
+      "display_name": "Windows Push Notifications User Service_1b7a61d",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [],
+      "transitive_deps": []
+    },
+    {
+      "name": "wuauserv",
+      "display_name": "Windows Update",
+      "timeout_ms": 180000,
+      "declared_timeout_ms": null,
+      "state": 4,
+      "direct_deps": [
+        "rpcss"
+      ],
+      "transitive_deps": [
+        "dcomlaunch",
+        "rpceptmapper",
+        "rpcss"
+      ]
+    }
+  ],
+  "total_win32_services": 320,
+  "total_registry_services": 876,
+  "scanned_at": "2026-12-11T14:53:43+00:00",
+  "history_rows": [
+    {
+      "ShutdownTime": 71527,
+      "ShutdownUserSessionTime": 3394,
+      "ShutdownSystemSessionsTime": 61742,
+      "ShutdownPreShutdownNotificationsTime": 56550,
+      "ShutdownServicesTime": 5012
+    },
+    {
+      "ShutdownTime": 315495,
+      "ShutdownUserSessionTime": 11313,
+      "ShutdownSystemSessionsTime": 302634,
+      "ShutdownPreShutdownNotificationsTime": 297103,
+      "ShutdownServicesTime": 5008
+    },
+    {
+      "ShutdownTime": 430409,
+      "ShutdownUserSessionTime": 23475,
+      "ShutdownSystemSessionsTime": 327836,
+      "ShutdownPreShutdownNotificationsTime": 322178,
+      "ShutdownServicesTime": 5006
+    },
+    {
+      "ShutdownTime": 10846,
+      "ShutdownUserSessionTime": 5069,
+      "ShutdownSystemSessionsTime": 3210,
+      "ShutdownPreShutdownNotificationsTime": 1195,
+      "ShutdownServicesTime": 1893
+    },
+    {
+      "ShutdownTime": 10321,
+      "ShutdownUserSessionTime": 3395,
+      "ShutdownSystemSessionsTime": 6161,
+      "ShutdownPreShutdownNotificationsTime": 1070,
+      "ShutdownServicesTime": 5008
+    },
+    {
+      "ShutdownTime": 381103,
+      "ShutdownUserSessionTime": 22845,
+      "ShutdownSystemSessionsTime": 345348,
+      "ShutdownPreShutdownNotificationsTime": 342659,
+      "ShutdownServicesTime": 2340
+    },
+    {
+      "ShutdownTime": 41209,
+      "ShutdownUserSessionTime": 21120,
+      "ShutdownSystemSessionsTime": 4256,
+      "ShutdownPreShutdownNotificationsTime": 2240,
+      "ShutdownServicesTime": 1903
+    },
+    {
+      "ShutdownTime": 18163,
+      "ShutdownUserSessionTime": 6368,
+      "ShutdownSystemSessionsTime": 9353,
+      "ShutdownPreShutdownNotificationsTime": 4235,
+      "ShutdownServicesTime": 5014
+    },
+    {
+      "ShutdownTime": 20308,
+      "ShutdownUserSessionTime": 5896,
+      "ShutdownSystemSessionsTime": 6647,
+      "ShutdownPreShutdownNotificationsTime": 1491,
+      "ShutdownServicesTime": 5001
+    },
+    {
+      "ShutdownTime": 10400,
+      "ShutdownUserSessionTime": 2577,
+      "ShutdownSystemSessionsTime": 6580,
+      "ShutdownPreShutdownNotificationsTime": 1520,
+      "ShutdownServicesTime": 4996
+    },
+    {
+      "ShutdownTime": 34944,
+      "ShutdownUserSessionTime": 22456,
+      "ShutdownSystemSessionsTime": 3134,
+      "ShutdownPreShutdownNotificationsTime": 1097,
+      "ShutdownServicesTime": 1946
+    },
+    {
+      "ShutdownTime": 36549,
+      "ShutdownUserSessionTime": 10630,
+      "ShutdownSystemSessionsTime": 2716,
+      "ShutdownPreShutdownNotificationsTime": 1488,
+      "ShutdownServicesTime": 1085
+    },
+    {
+      "ShutdownTime": 28004,
+      "ShutdownUserSessionTime": 16836,
+      "ShutdownSystemSessionsTime": 6984,
+      "ShutdownPreShutdownNotificationsTime": 1788,
+      "ShutdownServicesTime": 5009
+    },
+    {
+      "ShutdownTime": 26280,
+      "ShutdownUserSessionTime": 14346,
+      "ShutdownSystemSessionsTime": 6605,
+      "ShutdownPreShutdownNotificationsTime": 1456,
+      "ShutdownServicesTime": 5013
+    },
+    {
+      "ShutdownTime": 30040,
+      "ShutdownUserSessionTime": 17957,
+      "ShutdownSystemSessionsTime": 5837,
+      "ShutdownPreShutdownNotificationsTime": 648,
+      "ShutdownServicesTime": 5001
+    },
+    {
+      "ShutdownTime": 27686,
+      "ShutdownUserSessionTime": 15032,
+      "ShutdownSystemSessionsTime": 6210,
+      "ShutdownPreShutdownNotificationsTime": 971,
+      "ShutdownServicesTime": 5001
+    },
+    {
+      "ShutdownTime": 12509,
+      "ShutdownUserSessionTime": 5894,
+      "ShutdownSystemSessionsTime": 5487,
+      "ShutdownPreShutdownNotificationsTime": 336,
+      "ShutdownServicesTime": 5003
+    },
+    {
+      "ShutdownTime": 50719,
+      "ShutdownUserSessionTime": 20112,
+      "ShutdownSystemSessionsTime": 21114,
+      "ShutdownPreShutdownNotificationsTime": 15920,
+      "ShutdownServicesTime": 5006
+    },
+    {
+      "ShutdownTime": 21454,
+      "ShutdownUserSessionTime": 13572,
+      "ShutdownSystemSessionsTime": 3375,
+      "ShutdownPreShutdownNotificationsTime": 1473,
+      "ShutdownServicesTime": 1722
+    },
+    {
+      "ShutdownTime": 54706,
+      "ShutdownUserSessionTime": 32695,
+      "ShutdownSystemSessionsTime": 6695,
+      "ShutdownPreShutdownNotificationsTime": 1254,
+      "ShutdownServicesTime": 5009
+    },
+    {
+      "ShutdownTime": 22591,
+      "ShutdownUserSessionTime": 14120,
+      "ShutdownSystemSessionsTime": 6903,
+      "ShutdownPreShutdownNotificationsTime": 1695,
+      "ShutdownServicesTime": 5006
+    },
+    {
+      "ShutdownTime": 36569,
+      "ShutdownUserSessionTime": 21384,
+      "ShutdownSystemSessionsTime": 7108,
+      "ShutdownPreShutdownNotificationsTime": 1545,
+      "ShutdownServicesTime": 5003
+    },
+    {
+      "ShutdownTime": 24391,
+      "ShutdownUserSessionTime": 11888,
+      "ShutdownSystemSessionsTime": 8399,
+      "ShutdownPreShutdownNotificationsTime": 4555,
+      "ShutdownServicesTime": 3449
+    },
+    {
+      "ShutdownTime": 29309,
+      "ShutdownUserSessionTime": 22211,
+      "ShutdownSystemSessionsTime": 5258,
+      "ShutdownPreShutdownNotificationsTime": 0,
+      "ShutdownServicesTime": 5006
+    },
+    {
+      "ShutdownTime": 28063,
+      "ShutdownUserSessionTime": 11912,
+      "ShutdownSystemSessionsTime": 9881,
+      "ShutdownPreShutdownNotificationsTime": 4470,
+      "ShutdownServicesTime": 5009
+    },
+    {
+      "ShutdownTime": 27640,
+      "ShutdownUserSessionTime": 12651,
+      "ShutdownSystemSessionsTime": 9331,
+      "ShutdownPreShutdownNotificationsTime": 3568,
+      "ShutdownServicesTime": 5009
+    },
+    {
+      "ShutdownTime": 61483,
+      "ShutdownUserSessionTime": 33238,
+      "ShutdownSystemSessionsTime": 5617,
+      "ShutdownPreShutdownNotificationsTime": 411,
+      "ShutdownServicesTime": 5014
+    },
+    {
+      "ShutdownTime": 21658,
+      "ShutdownUserSessionTime": 11082,
+      "ShutdownSystemSessionsTime": 6307,
+      "ShutdownPreShutdownNotificationsTime": 1090,
+      "ShutdownServicesTime": 5014
+    },
+    {
+      "ShutdownTime": 12508,
+      "ShutdownUserSessionTime": 1665,
+      "ShutdownSystemSessionsTime": 7211,
+      "ShutdownPreShutdownNotificationsTime": 2132,
+      "ShutdownServicesTime": 5010
+    },
+    {
+      "ShutdownTime": 9779,
+      "ShutdownUserSessionTime": 1545,
+      "ShutdownSystemSessionsTime": 7161,
+      "ShutdownPreShutdownNotificationsTime": 2096,
+      "ShutdownServicesTime": 5013
+    },
+    {
+      "ShutdownTime": 8202,
+      "ShutdownUserSessionTime": 1599,
+      "ShutdownSystemSessionsTime": 5554,
+      "ShutdownPreShutdownNotificationsTime": 493,
+      "ShutdownServicesTime": 5007
+    },
+    {
+      "ShutdownTime": 24541,
+      "ShutdownUserSessionTime": 13866,
+      "ShutdownSystemSessionsTime": 4475,
+      "ShutdownPreShutdownNotificationsTime": 2431,
+      "ShutdownServicesTime": 1955
+    },
+    {
+      "ShutdownTime": 18442,
+      "ShutdownUserSessionTime": 7231,
+      "ShutdownSystemSessionsTime": 7983,
+      "ShutdownPreShutdownNotificationsTime": 2867,
+      "ShutdownServicesTime": 5009
+    },
+    {
+      "ShutdownTime": 120388,
+      "ShutdownUserSessionTime": 18201,
+      "ShutdownSystemSessionsTime": 84229,
+      "ShutdownPreShutdownNotificationsTime": 81985,
+      "ShutdownServicesTime": 2087
+    }
+  ]
+}
